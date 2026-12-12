@@ -1,6 +1,6 @@
 # 👋 Hey there! I'm Ali Badran
 
-🎓 AI & Deep Learning Engineer | 💡 Biomedical AI Enthusiast | 🧠 Computer Vision Explorer  
+🤖 GenAI Engineer @ Konecta | 🎓 AI & Deep Learning Engineer | 💡 Biomedical AI Enthusiast  
 📍 Based in Cairo, Egypt | 🌍 Open to Remote & Global Roles  
 > "Building intelligent systems that learn, adapt, and make a difference."
 
@@ -8,7 +8,7 @@
 
 ## 🔍 About Me
 
-I'm a Systems & Biomedical Engineering senior at **Cairo University** (GPA: 3.84), passionate about blending **AI, healthcare, and software engineering** to solve real-world problems.
+I'm a GenAI Engineer at **Konecta** and a Systems & Biomedical Engineering graduate of **Cairo University** (GPA: 3.84), passionate about blending **AI, healthcare, and software engineering** to solve real-world problems.
 
 Whether it's enhancing medical images, predicting diseases, or crafting intuitive apps — I enjoy building smart, scalable solutions that matter. I believe in learning by doing, and my GitHub is where my curiosity lives.
 
@@ -35,7 +35,7 @@ An AI-powered financial assistant that combines IBM Watsonx, LangChain, and Grad
 - Accessible via both CLI & interactive Gradio web app
 - Uses LangSmith for prompt management and observability
 
-### [🤖 RAG-Powered Document Chatbot](https://github.com/AliBadran716/watsonx-rag-chatbot)
+### [🤖 RAG-Powered Document Chatbot](https://github.com/AliBadran716/rag-pdf-chatbot)
 An interactive **Retrieval-Augmented Generation (RAG) chatbot** that lets users upload PDFs and query them in natural language, with memory and source citations.  
 
 **Highlights:**
@@ -43,7 +43,7 @@ An interactive **Retrieval-Augmented Generation (RAG) chatbot** that lets users 
 - Implements embeddings, conversational QA, and source attribution
 - Real-time web interface for interactive document querying
 
-### 🫀 Cardiac Strain Mapping using Deep Learning (Graduation Project – Private – under publication)
+### [🫀 Cardiac Strain Mapping using Deep Learning (Graduation Project)](https://github.com/ossama971/GP-2025-Strain)
 A full-stack AI-powered web platform that estimates cardiac strain from cine MRI using deep learning, with DICOM visualization and AHA bull’s-eye plots.  
 
 **Highlights:**
@@ -56,6 +56,7 @@ A full-stack AI-powered web platform that estimates cardiac strain from cine MRI
 
 ## 📂 Other Cool Projects
 
+- 📘 [Product Manual Chatbot (RAG over appliance manuals)](https://github.com/AliBadran716/product-manual-chatbot)  
 - 🧠 [Chest X-ray Resolution Enhancement using ESRGAN](https://github.com/AliBadran716/Super-Resolution-of-Medical-X-ray-Images-Using-ESRGANs)  
 - ❤️ [Heart Disease Prediction (XGBoost)](https://github.com/AliBadran716/Heart_Disease_Prediction)  
 - 🖼️ [Computer Vision Toolkit](https://github.com/AliBadran716/Image-Processing-Kit)  
